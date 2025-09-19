@@ -54,7 +54,7 @@ A modern, interactive clone of Apple's iPhone 15 Pro website featuring 3D models
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/AnanyKoranne/apple_clone.git
    cd iphone-main
    ```
 
